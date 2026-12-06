@@ -21,9 +21,9 @@ Current projects:
     "Panzer General"
 
 * **[The Hill](/hex-games/the-hill/)** - My experimental playground. The map
-    looks horrible, but it has a computer opponent (Artificial Ineptness)
+    is simple, but it has a computer opponent (Artificial Ineptness)
 
-* **[War in Europe](/hex-games/wie) ** - An extremly large board game
+* **[War in Europe](/hex-games/wie)** - An extremly large board game
 
 The source is available on [github](https://github.com/uablrek/hex-games).
 All games are Work in Progress (WiP). If the graphics looks good, it's no
