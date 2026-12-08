@@ -6,7 +6,7 @@ This is probably one of the largest board games ever made:
 * About 3600 units-counters
 * 4 rule books
 
-<img src="map-layout.svg" width="40%" />
+<img src="map-layout.svg" width="55%" />
 
 Much to my surprise it works rather well in a browser.
 
