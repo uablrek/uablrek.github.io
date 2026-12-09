@@ -13,4 +13,8 @@ Much to my surprise it works rather well in a browser.
 Please read more on [github](
 https://github.com/uablrek/hex-games/blob/main/wie/README.md).
 
-* **[Poland Scenario](wie.html)** - Only option for now
+* **[Poland Scenario](wie.html)** - Only 4 turns. Good to start with
+* **[War in the West, Campaign 1939](wie.html?scenario=ww1939)** -
+  As above, with western front and neutrals
+* **[War in the West, Campaign 1939](wie.html?scenario=wie1939)** -
+  As above, with eastern powers
