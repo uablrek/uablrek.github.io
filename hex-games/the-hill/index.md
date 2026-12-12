@@ -31,5 +31,5 @@ The "AI" simply moves units to a hex with higher weight.
 
 ### Download
 
-* [html](the-hill.html)
+* [html](the-hill.html&server=offline)
 * [bundle](bundle.js)

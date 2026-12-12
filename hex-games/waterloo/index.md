@@ -16,5 +16,5 @@ https://github.com/uablrek/hex-games/blob/main/waterloo/README.md)
 
 ### Download
 
-* [html](waterloo.html)
+* [html](waterloo.html?server=offline)
 * [bundle](bundle.js)
