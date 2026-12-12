@@ -28,3 +28,8 @@ https://www.google.com/search?q=games+influence+map):
 <img src="/assets/the-hill-influence.png" width="75%" />
 
 The "AI" simply moves units to a hex with higher weight.
+
+### Download
+
+* [html](the-hill.html)
+* [bundle](bundle.js)

@@ -13,3 +13,8 @@ Please read more on [github](
 https://github.com/uablrek/hex-games/blob/main/waterloo/README.md)
 
 * **[Solitarie Game](waterloo.html?server=offline)** - Only option for now
+
+### Download
+
+* [html](waterloo.html)
+* [bundle](bundle.js)

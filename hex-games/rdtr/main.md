@@ -8,4 +8,10 @@ implemented.
 Please read more on [github](
 https://github.com/uablrek/hex-games/blob/main/rdtr/README.md).
 
-* **[1939/Campaign](rdtr-game.html?mode=offline)**
+* **[1939/Campaign](rdtr.html?mode=offline)**
+
+### Download
+
+* [html](rdtr.html)
+* [bundle](bundle.js)
+* [map](rdtr-map.png)

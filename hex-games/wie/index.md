@@ -18,3 +18,11 @@ https://github.com/uablrek/hex-games/blob/main/wie/README.md).
   As above, with western front and neutrals
 * **[War in the West, Campaign 1939](wie.html?scenario=wie1939)** -
   As above, with eastern powers
+
+### Download
+
+* [html](wie.html)
+* [bundle](bundle.js)
+* [map](wie-map.jpg)
+* [Old zip-archive](wie.zip) - Included for backward compatibility.
+  If you use it, update the bundle after un-zip

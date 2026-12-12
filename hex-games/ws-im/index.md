@@ -34,3 +34,9 @@ https://github.com/uablrek/hex-games/blob/main/ws-im/README.md).
     locally (from a `file://` URL) you may create your own scenario,
     otherwise this is the "test-scenario"
 
+
+### Download
+
+* [html](ws-im.html)
+* [bundle](bundle.js)
+* [solo-tables](solo-tables.js) - Tables for the "solo" AI

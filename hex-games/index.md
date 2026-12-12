@@ -7,24 +7,49 @@ use HTML5/canvas and JavaScript.
 **NOTE**: the games uses keyboard&mouse, so they can't be played on a
 phone or pad.
 
-Current projects:
+Games that can be played, at least solitarie:
 
 * **[Wooden Ships & Iron Men](/hex-games/ws-im/)** (WS&IM) - Sea battles with
     ships from the Napoleonic era. Has AI (computer opponent)
+
+* **[War in Europe](/hex-games/wie)** - An extremly large board game
+
+* **[Gettysburg](/hex-games/gettysburg)** - American civil war battle at July 1, 1863
+
+* **[The Hill](/hex-games/the-hill/)** - My experimental playground. The map
+    is simple, but it has a computer opponent (sort of)
+
+Games in development (incomplete, or have bugs):
 
 * **[Waterloo](/hex-games/waterloo/)** (NaW) - The famous battle in 1815
 
 * **[Rise and Decline of the Third Reich](/hex-games/rdtr/main.html)** (RDTR) -
     World War II simulation
 
-* **[LGeneral](/hex-games/lgeneral/)** - Maps of the computer game
-    "Panzer General"
-
-* **[The Hill](/hex-games/the-hill/)** - My experimental playground. The map
-    is simple, but it has a computer opponent (Artificial Ineptness)
-
-* **[War in Europe](/hex-games/wie)** - An extremly large board game
+* **[LGeneral](/hex-games/lgeneral/)** - Maps and units of the
+    computer game "Panzer General". Not playable but looks beautiful.
 
 The source is available on [github](https://github.com/uablrek/hex-games).
-All games are Work in Progress (WiP). If the graphics looks good, it's no
-thanks to me, but thanks to artists on [BGG](https://boardgamegeek.com/).
+All games are Work in Progress (WiP). If the map graphics looks good, it's
+no thanks to me, but thanks to artists, on
+[BGG](https://boardgamegeek.com/) and elsewhere.
+
+## Download a game
+
+All games are free to download, and if you intend to play them, I
+recommend that you do. The games consists of only a few parts:
+
+1. The html file
+2. The bundle. Contains all code, and some images
+3. The map. This is only for games with large maps, usually the map is
+   included in the bundle.
+4. In rare cases a game may have more items
+
+You must download all items (usually just 2). On later upgrades, you
+only have to upgrade the bundle, and you can backup the old one.
+
+The items can be downloaded by a right-click on the link, and select
+"Save Link As...". Save all 2-3 items in the same directory, and start
+by double-click on the html file, or a file URL like
+`file:///path/to/file.html`. You may add a `?` and options to the
+URL. Options are described in the README on github.
