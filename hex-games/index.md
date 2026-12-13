@@ -49,7 +49,20 @@ You must download all items (usually just 2). On later upgrades, you
 only have to upgrade the bundle, and you can backup the old one.
 
 The items can be downloaded by a right-click on the link, and select
-"Save Link As...". Save all 2-3 items in the same directory, and start
+"Save Link As...". Save all items in the same directory, and start
 by double-click on the html file, or a file URL like
 `file:///path/to/file.html`. You may add a `?` and options to the
-URL. Options are described in the README on github.
+URL. Options are described on [github](
+https://github.com/uablrek/hex-games/blob/main/README.md#url).
+
+## Why?
+
+Some games are available as *excellent* [Vssal modules](
+https://vassalengine.org/), So a fair question is "Why do I
+bother?". The answer is that, as a retired programmer, I code hobby
+projects for fun and to learn.
+[Hex-games](https://github.com/uablrek/hex-games) is my first
+JavaScript project.
+
+And I also like the simplicity of browser based games. Nothing has to
+be installed, you just load a link and start playing.
