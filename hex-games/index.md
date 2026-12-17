@@ -16,6 +16,8 @@ Games that can be played, at least solitarie:
 
 * **[Gettysburg](/hex-games/gettysburg)** - American civil war battle at July 1, 1863
 
+* **[Afrika Korps](/hex-games/akorps)** - The WW2 Africa campaign
+
 * **[The Hill](/hex-games/the-hill/)** - My experimental playground. The map
     is simple, but it has a computer opponent (sort of)
 
