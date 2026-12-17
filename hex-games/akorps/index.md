@@ -10,6 +10,7 @@ https://github.com/uablrek/hex-games/blob/main/akorps/README.md)
 
 * [html](akorps.html) - Right-click and "Save link as..."
 * [bundle](bundle.js) - Right-click and "Save link as..."
+* [map](akorps-map.png) - Right-click and "Save link as..."
 
-Download both files to the same directory. Start by double-click on
+Download these 3 files to the same directory. Start by double-click on
 the html-file.
